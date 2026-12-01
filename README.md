@@ -4,7 +4,9 @@
 TODO.
 
 ### Milestone 2
-TODO.
+https://docs.google.com/drawings/d/1JPGtmvf23UOkkbLrzNtNnAdXy7AQ8awBni98IYLydMU/edit
+<img width="518" height="337" alt="Screenshot 2026-11-26 175518" src="https://github.com/user-attachments/assets/94403563-ffa8-487a-a309-ab1ef63e544c" />
+
 
 ## Playtesting Reports
 ### Milestone 1
