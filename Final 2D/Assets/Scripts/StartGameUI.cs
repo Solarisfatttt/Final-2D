@@ -11,4 +11,4 @@ public class StartGameUI : MonoBehaviour
     {
         _gameController.StartGame();
     }
-}   
+}

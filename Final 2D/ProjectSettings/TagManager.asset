@@ -5,14 +5,15 @@ TagManager:
   serializedVersion: 3
   tags:
   - Ground
+  - ground
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Platform
   - Water
   - UI
-  - 
+  - Backgr
   - 
   - 
   - 
@@ -47,3 +48,4 @@ TagManager:
     locked: 0
   m_RenderingLayers:
   - Default
+  m_MigratedRenderPipelines: []
