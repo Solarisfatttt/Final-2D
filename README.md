@@ -46,18 +46,18 @@ Both features worked correctly after testing.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
-
+Player can not jump before landing after a jump, but player is still able to jump when falling down the platform without jumping
+fixed: _isGrounded is set to false when absolute value for vertical speed is more than 0.05f 
 #### Report 2
-TODO.
-
+idle animation and flying animation switches in when flying
+fixed: function on fly to idle was incorrect
 ### Milestone 2
 #### Report 1
-TODO.
-
+Friend: the game runs smoothly but I wounder why I cannot eat foods
+fixed: I forget to add instruction about keys and their functions in the detail/description on itch
 #### Report 2
-TODO.
-
+Friend: can you add a collision check on items right under the cat otherwise it might be too hard.
+not a bug: however, we can try to change the shape and size of kickleft and kickright to make kick easier
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
 - [Ninja cat sprites](https://opengameart.org/content/cat-fighter-sprite-sheet)
